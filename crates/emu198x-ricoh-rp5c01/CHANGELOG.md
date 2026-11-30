@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-11-30
+
+### Changed
+
+- Released from its own repository, [emu198x/ricoh-rp5c01](https://github.com/emu198x/ricoh-rp5c01), with its history. No change to the code.
+
+## [0.1.0]
+
 ### Added
 
-- Ricoh RP5C01 real-time clock: BCD time and calendar, alarm block, 26 nibbles of battery-backed RAM. First release, at 0.1.0.
+- Ricoh RP5C01 real-time clock: BCD time and calendar, alarm block, 26 nibbles of battery-backed RAM.
