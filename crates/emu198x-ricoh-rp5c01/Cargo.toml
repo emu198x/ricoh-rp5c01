@@ -3,7 +3,7 @@ name = "emu198x-ricoh-rp5c01"
 description = "Ricoh RP5C01 real-time clock: BCD time and calendar, alarm block, 26 nibbles of battery-backed RAM"
 # Independently versioned, not the workspace lockstep version, like the other
 # published chip crates.
-version = "0.1.0"
+version = "0.1.1"
 edition.workspace = true
 license.workspace = true
 repository.workspace = true
